@@ -1,16 +1,16 @@
-# React + Vite
+# Solar Shift AI ☀️🔋
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **Live Demo:** [solar-shift-ai.vercel.app](https://solar-shift-ai.vercel.app/)
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Solar Shift AI** is an AI-driven dashboard conceptualized and built entirely from scratch during a rigorous 72-hour hackathon. 
 
-## React Compiler
+Designed specifically for the B2B sector—primarily Data Centers—this project aims to optimize energy consumption and reduce operational costs. The system acts as a monitoring and decision-support dashboard that leverages Artificial Intelligence to analyze environmental data and energy demands in real-time. 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Instead of relying on static rules, the underlying AI models evaluate current conditions to provide smart recommendations for seamlessly switching between sustainable energy (solar) and the main power grid. 
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Key Highlights:**
+* **Hackathon Prototype:** Developed under extreme time constraints (72 hours), showcasing rapid problem-solving and MVP delivery.
+* **Interactive Dashboard:** Provides a clear, user-friendly interface for monitoring energy metrics and AI-driven insights.
+* **AI Integration:** Utilizes machine learning concepts to optimize energy shifting strategies for high-consumption facilities.
