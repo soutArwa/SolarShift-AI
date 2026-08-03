@@ -1,16 +1,66 @@
 # Solar Shift AI ☀️🔋
 
-> **Live Demo:** [solar-shift-ai.vercel.app](https://solar-shift-ai.vercel.app/)
+## Live Demo
+https://solar-shift-ai.vercel.app
+
+---
 
 ## Overview
 
-**Solar Shift AI** is an AI-driven dashboard conceptualized and built entirely from scratch during a rigorous 72-hour hackathon. 
+Solar Shift AI is an AI-powered energy management dashboard developed from scratch during a 72-hour hackathon.
 
-Designed specifically for the B2B sector—primarily Data Centers—this project aims to optimize energy consumption and reduce operational costs. The system acts as a monitoring and decision-support dashboard that leverages Artificial Intelligence to analyze environmental data and energy demands in real-time. 
+The project is designed for business environments, particularly data centers, where energy consumption is high and operational efficiency is critical. It provides a real-time monitoring dashboard that helps organizations optimize energy usage while reducing operational costs.
 
-Instead of relying on static rules, the underlying AI models evaluate current conditions to provide smart recommendations for seamlessly switching between sustainable energy (solar) and the main power grid. 
+By analyzing environmental conditions and power demand, the system provides intelligent recommendations for switching between solar energy and the main power grid, enabling more efficient and sustainable energy management.
 
-**Key Highlights:**
-* **Hackathon Prototype:** Developed under extreme time constraints (72 hours), showcasing rapid problem-solving and MVP delivery.
-* **Interactive Dashboard:** Provides a clear, user-friendly interface for monitoring energy metrics and AI-driven insights.
-* **AI Integration:** Utilizes machine learning concepts to optimize energy shifting strategies for high-consumption facilities.
+---
+
+## Features
+
+- Real-time energy monitoring dashboard
+- AI-powered energy optimization recommendations
+- Smart switching between solar energy and the main power grid
+- Interactive and user-friendly interface
+- Designed for high-energy-consumption facilities such as data centers
+
+---
+
+## My Contributions
+
+- UI/UX Design
+- Dashboard Design
+- Team Collaboration
+- AI Feature Planning
+- System Documentation
+- Prototype Development
+
+---
+
+## Technologies
+
+- React
+- Vite
+- Tailwind CSS
+- AI / Machine Learning Concepts
+- Figma
+
+---
+
+## Project Highlights
+
+- Built entirely during a 72-hour hackathon.
+- Designed to support AI-driven energy management decisions.
+- Focused on reducing operational costs through intelligent energy optimization.
+- Encourages sustainable energy usage by maximizing solar energy utilization whenever possible.
+
+---
+
+## Live Demo
+
+https://solar-shift-ai.vercel.app
+
+---
+
+## Project Goal
+
+To demonstrate how Artificial Intelligence can help businesses optimize energy consumption, reduce operational costs, and support sustainable energy management through an intelligent decision-support dashboard.
